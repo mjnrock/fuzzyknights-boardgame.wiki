@@ -12,6 +12,7 @@ There are **four (4)** different types of tokens that will be dropped or placed 
 > *Example*
 > 
 > **Total Players: 3**
+>
 > |Token|Symbol|Quantity|
 > |---|---|---|
 > |Item|🎁|15|
