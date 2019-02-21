@@ -1,1 +1,1 @@
-Welcome to the fuzzyknights-boardgame wiki!
+Welcome to the FuzzyKnights Board Game Wiki!
