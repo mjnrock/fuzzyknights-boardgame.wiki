@@ -1,1 +1,0 @@
-Welcome to the FuzzyKnights Board Game Wiki!
