@@ -27,7 +27,9 @@ There are **four (4)** different types of tokens that will be dropped or placed 
 ## City Placement
 Once the **First Player** has been determined, the `City` of each Player will be placed on **any** open tile on the map.  The **First Player** will place his or her `City` first, the each Player *counter clockwise* will take turns placing his or her city until all `Cities` have been placed.
 
-> *Example* **1 Player worth of Tokens**
+> *Example*
+> 
+> **1 Player worth of Tokens**
 > 
 > ||1|2|3|4|5|6|7|8|9|10|
 > |-|-|-|-|-|-|-|-|-|-|-|
