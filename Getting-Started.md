@@ -3,7 +3,7 @@
 There are **four (4)** different types of resources
 
 |Resource|Symbol|
-|-|-|
+|---|---|
 |Coin|💰|
 |Wood|🌳|
 |Food|🥩|
@@ -11,7 +11,7 @@ There are **four (4)** different types of resources
 
 Each Player receives an **initial cache** of resources, as specified below.
 |💰|🌳|
-|-|-|
+|---|---|
 |**`+5`**|**`+10`**|
 
 ---
@@ -21,7 +21,7 @@ Every Player will roll **`1d6`**. The highest roll goes first and Player turn-or
 In the event of ties on the highest rolls, those Players continue to roll **`1d6`** until the tie is resolved.
 
 |Roll|
-|-|
+|---|
 |🎲 **`1d6`**|
 
 > *Example*
@@ -29,7 +29,7 @@ In the event of ties on the highest rolls, those Players continue to roll **`1d6
 > 
 > **Total Players: 3**
 > |Player|Roll|Result|
-> |-|-|-|
+> |---|---|---|
 > |Player A|**`1d6`**|🎲 **6**|
 > |Player B|**`1d6`**|🎲 **2**|
 > |Player C|**`1d6`**|🎲 **3**|
@@ -61,7 +61,7 @@ then the `Acquisition` cycle is over and `Exploration Phases` begin for the Play
 #### Cities
 Each Player receives the cache below for each City that s/he owns.
 |💰|🌳|🥩|⛏️|
-|-|-|-|-|
+|---|---|---|---|
 |**`+2`**|**`+1`**|**`+1`**|**`+1`**|
 
 > *Example*
@@ -69,7 +69,7 @@ Each Player receives the cache below for each City that s/he owns.
 > 
 > **Total Cities: 3**
 > ||Formula|Result|
-> |-|-|-|
+> |---|---|---|
 > |💰|`2 * (3)`|**+6** 💰|
 > |🌳|`1 * (3)`|**+3** 🌳|
 > |🥩|`1 * (3)`|**+3** 🥩|
@@ -85,7 +85,7 @@ For each resource Mine that a Player owns, receive **`+1`** of that resource.
 #### Heroes
 Each Player must pay the fees below for **each Hero** that s/he owns, unless that Hero is currently garrisoned at a City.
 |🥩|
-|-|
+|---|
 |**`-1`**|
 
 > *Example*
@@ -93,7 +93,7 @@ Each Player must pay the fees below for **each Hero** that s/he owns, unless tha
 > 
 > **Total Heroes: 5**
 > ||Formula|Result|
-> |-|-|-|
+> |---|---|---|
 > |🥩|`1 * (5)`|**-5** 🥩|
 > *Result*
 > 
@@ -109,7 +109,7 @@ Rank 2 upgrades can only be purchased once its Rank 1 building has been built.
 #### Recruit Spawners [ 🏛️ ]
 ##### Costs: *Rank ⭐*
 ||💰|🌳|🥩|⛏️|Requirements|
-|-|-|-|-|-|-|
+|---|---|---|---|---|---|
 |**🏛️ Tier 1**|-|`5`|-|-|`N/A`|
 |**🏛️ Tier 2**|`5`|`5`|-|-|`🏛️ Tier 1 (⭐)`|
 |**🏛️ Tier 3**|`10`|`10`|-|`5`|`🏛️ Tier 2 (⭐)`|
@@ -118,7 +118,7 @@ Rank 2 upgrades can only be purchased once its Rank 1 building has been built.
 
 ##### Costs: *Rank ⭐⭐*
 ||💰|🌳|🥩|⛏️|Requirements|
-|-|-|-|-|-|-|
+|---|---|---|---|---|---|
 |**🏛️ Tier 1**|-|`10`|-|-|`N/A`|
 |**🏛️ Tier 2**|`10`|`10`|-|-|`🏛️ Tier 1 (⭐⭐)`|
 |**🏛️ Tier 3**|`15`|`15`|-|`10`|`🏛️ Tier 2 (⭐⭐)`|
@@ -131,7 +131,7 @@ Players can purchase as many recruits as s/he can afford, provided that s/he has
 #### Recruits [ 🧟️ ]
 ##### Costs: *Rank ⭐*
 ||💰|🌳|🥩|⛏️|Requirements|
-|-|-|-|-|-|-|
+|---|---|---|---|---|---|
 |**🧟️ Tier 1**|`1`|-|-|-|`🏛️ Tier 1 (⭐)`|
 |**🧟️ Tier 2**|`2`|-|-|-|`🏛️ Tier 2 (⭐)`|
 |**🧟️ Tier 3**|`3`|-|-|-|`🏛️ Tier 3 (⭐)`|
@@ -140,7 +140,7 @@ Players can purchase as many recruits as s/he can afford, provided that s/he has
 
 ##### Costs: *Rank ⭐⭐*
 ||💰|🌳|🥩|⛏️|Requirements|
-|-|-|-|-|-|-|
+|---|---|---|---|---|---|
 |**🧟️ Tier 1**|`2`|-|`1`|-|`🏛️ Tier 1 (⭐⭐)`|
 |**🧟️ Tier 2**|`3`|-|`1`|-|`🏛️ Tier 2 (⭐⭐)`|
 |**🧟️ Tier 3**|`4`|-|`2`|-|`🏛️ Tier 3 (⭐⭐)`|
@@ -159,7 +159,7 @@ To begin exploring, roll **`1d10`** to determine movement range for **each Hero*
 > 
 > **Total Heroes: 3**
 > |Hero|Roll|Result|
-> |-|-|-|
+> |---|---|---|
 > |Hero A|**`1d10`**|🎲 **4**|
 > |Hero B|**`1d10`**|🎲 **9**|
 > |Hero C|**`1d10`**|🎲 **1**|
@@ -177,7 +177,7 @@ To begin exploring, roll **`1d10`** to determine movement range for **each Hero*
 > **Movement Sequence**
 > 
 > |Sequence|Action|🐎 A|🐎 B|🐎 C|
-> |-|-|-|-|-|
+> |---|---|---|---|---|
 > |**Hero A**|**`MOVE 🐎(-1)`**|`4 - 1 = 3`|`9`|`1`|
 > |**Hero C**|**`STAY 🐎`**|`3`|`9`|`STAY => 0`|
 > |**Hero B**|**`MOVE 🐎(-7)`**|`3`|`9 - 7 = 2`|`0`|
@@ -190,11 +190,11 @@ To begin exploring, roll **`1d10`** to determine movement range for **each Hero*
 ## Resources
 
 |Roll|
-|-|
+|---|
 |🎲 **`1d4`**|
 
 |Result|Resource|
-|-|-|
+|---|---|
 |🎲 **1**|💰|
 |🎲 **2**|🌳|
 |🎲 **3**|🥩|
@@ -210,13 +210,13 @@ The Player must roll **`1d20`** to determine if the `Mine` has any Guardians pre
 > **Rolling for Mine Guardians**
 > 
 > |Roll|Result|
-> |-|-|
+> |---|---|
 > |**`1d20`**|🎲 **4**|
 > 
 > **Rolling for Resource Type on Undetermined Mine**
 > 
 > |Roll|Result|Resource|
-> |-|-|-|
+> |---|---|---|
 > |**`1d4`**|🎲 **3**|**🥩**|
 > 
 > *Result*
@@ -233,12 +233,12 @@ If the Player rolls an **`18`**, **`19`**, or **`20`** then the `Mine` **has** G
 > **Rolling for Mine Guardians**
 >
 > |Roll|Result||Guardian|
-> |-|-|-|-|
+> |---|---|---|---|
 > |**`1d20`**|🎲 **19**|=|🧟️ x **`1d6 +2`**|
 > 
 > Guardian Quantity Roll
 > |Roll|Result|
-> |-|-|
+> |---|---|
 > |**`1d6 +2`**|🎲 **4**|
 > 
 > *Result*
