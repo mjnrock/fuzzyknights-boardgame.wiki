@@ -10,6 +10,7 @@ There are **four (4)** different types of resources
 |Stone|⛏️|
 
 Each Player receives an **initial cache** of resources, as specified below.
+
 |💰|🌳|
 |---|---|
 |**`+5`**|**`+10`**|
@@ -28,6 +29,7 @@ In the event of ties on the highest rolls, those Players continue to roll **`1d6
 > **Comparing Rolls**
 > 
 > **Total Players: 3**
+> 
 > |Player|Roll|Result|
 > |---|---|---|
 > |Player A|**`1d6`**|🎲 **6**|
@@ -60,6 +62,7 @@ then the `Acquisition` cycle is over and `Exploration Phases` begin for the Play
 ### Resource Phase
 #### Cities
 Each Player receives the cache below for each City that s/he owns.
+
 |💰|🌳|🥩|⛏️|
 |---|---|---|---|
 |**`+2`**|**`+1`**|**`+1`**|**`+1`**|
@@ -68,6 +71,7 @@ Each Player receives the cache below for each City that s/he owns.
 > **Calculating Total Cost**
 > 
 > **Total Cities: 3**
+> 
 > ||Formula|Result|
 > |---|---|---|
 > |💰|`2 * (3)`|**+6** 💰|
@@ -84,6 +88,7 @@ For each resource Mine that a Player owns, receive **`+1`** of that resource.
 ### Remittance Phase
 #### Heroes
 Each Player must pay the fees below for **each Hero** that s/he owns, unless that Hero is currently garrisoned at a City.
+
 |🥩|
 |---|
 |**`-1`**|
@@ -92,6 +97,7 @@ Each Player must pay the fees below for **each Hero** that s/he owns, unless tha
 > **Calculating Total Cost**
 > 
 > **Total Heroes: 5**
+> 
 > ||Formula|Result|
 > |---|---|---|
 > |🥩|`1 * (5)`|**-5** 🥩|
@@ -108,6 +114,7 @@ Rank 2 upgrades can only be purchased once its Rank 1 building has been built.
 
 #### Recruit Spawners [ 🏛️ ]
 ##### Costs: *Rank ⭐*
+
 ||💰|🌳|🥩|⛏️|Requirements|
 |---|---|---|---|---|---|
 |**🏛️ Tier 1**|-|`5`|-|-|`N/A`|
@@ -117,6 +124,7 @@ Rank 2 upgrades can only be purchased once its Rank 1 building has been built.
 |**🏛️ Tier 5**|`25`|`25`|`10`|`25`|`🏛️ Tier 4 (⭐)`|
 
 ##### Costs: *Rank ⭐⭐*
+
 ||💰|🌳|🥩|⛏️|Requirements|
 |---|---|---|---|---|---|
 |**🏛️ Tier 1**|-|`10`|-|-|`N/A`|
@@ -130,6 +138,7 @@ Players can purchase as many recruits as s/he can afford, provided that s/he has
 
 #### Recruits [ 🧟️ ]
 ##### Costs: *Rank ⭐*
+
 ||💰|🌳|🥩|⛏️|Requirements|
 |---|---|---|---|---|---|
 |**🧟️ Tier 1**|`1`|-|-|-|`🏛️ Tier 1 (⭐)`|
@@ -139,6 +148,7 @@ Players can purchase as many recruits as s/he can afford, provided that s/he has
 |**🧟️ Tier 5**|`5`|-|-|-|`🏛️ Tier 5 (⭐)`|
 
 ##### Costs: *Rank ⭐⭐*
+
 ||💰|🌳|🥩|⛏️|Requirements|
 |---|---|---|---|---|---|
 |**🧟️ Tier 1**|`2`|-|`1`|-|`🏛️ Tier 1 (⭐⭐)`|
@@ -158,6 +168,7 @@ To begin exploring, roll **`1d10`** to determine movement range for **each Hero*
 > **Rolling for Movement**
 > 
 > **Total Heroes: 3**
+> 
 > |Hero|Roll|Result|
 > |---|---|---|
 > |Hero A|**`1d10`**|🎲 **4**|
@@ -237,6 +248,7 @@ If the Player rolls an **`18`**, **`19`**, or **`20`** then the `Mine` **has** G
 > |**`1d20`**|🎲 **19**|=|🧟️ x **`1d6 +2`**|
 > 
 > Guardian Quantity Roll
+> 
 > |Roll|Result|
 > |---|---|
 > |**`1d6 +2`**|🎲 **4**|
