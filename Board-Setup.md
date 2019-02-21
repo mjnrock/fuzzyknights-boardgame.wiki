@@ -3,7 +3,7 @@
 There are **four (4)** different types of tokens that will be dropped or placed randomly (Players' choice) on the board for setup.
 
 |Token|Symbol|Quantity|
-|-|-|-|
+|---|---|---|
 |Item|🎁|5 x Player Count|
 |Resource|💎|5 x Player Count|
 |Monster|🧟|5 x Player Count|
@@ -13,7 +13,7 @@ There are **four (4)** different types of tokens that will be dropped or placed 
 > 
 > **Total Players: 3**
 > |Token|Symbol|Quantity|
-> |-|-|-|
+> |---|---|---|
 > |Item|🎁|15|
 > |Resource|💎|15|
 > |Monster|🧟|15|
