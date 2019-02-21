@@ -35,6 +35,7 @@ In the event of ties on the highest rolls, those Players continue to roll **`1d6
 > |Player A|**`1d6`**|🎲 **6**|
 > |Player B|**`1d6`**|🎲 **2**|
 > |Player C|**`1d6`**|🎲 **3**|
+> 
 > As a result, **Player A** goes first.  Play would proceed *counter clockwise* to **Player A**
 
 ---
@@ -78,6 +79,7 @@ Each Player receives the cache below for each City that s/he owns.
 > |🌳|`1 * (3)`|**+3** 🌳|
 > |🥩|`1 * (3)`|**+3** 🥩|
 > |⛏️|`1 * (3)`|**+3** ⛏️|
+> 
 > *Result*
 > 
 > **`Player A: 💰(+6) 🌳(+3) 🥩(+3) ⛏️(+3)`**
@@ -101,6 +103,7 @@ Each Player must pay the fees below for **each Hero** that s/he owns, unless tha
 > ||Formula|Result|
 > |---|---|---|
 > |🥩|`1 * (5)`|**-5** 🥩|
+> 
 > *Result*
 > 
 > **`Player A: 🥩(-5)`**
