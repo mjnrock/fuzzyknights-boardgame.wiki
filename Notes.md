@@ -20,7 +20,7 @@ Spawns at any of your cities
 ------
 
 
-###Battle
+### Battle
 Hero tier/rank dice is equivalent to tier 2 rank 2 (2d6+6)
 
 
