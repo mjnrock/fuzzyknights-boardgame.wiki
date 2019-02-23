@@ -30,6 +30,8 @@ On a monster interaction, roll a 1dP.
 
 2d6 determines quantity of monsters
 
+Bribe cost is identical to appropriate tiered and ranked city recruit
+
 -----
 
 
