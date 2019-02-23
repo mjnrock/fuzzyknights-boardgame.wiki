@@ -28,7 +28,9 @@ On a monster interaction, roll a 1dP.
 100% defects
 80 or 90 bribe, else attack
 
+2d6 determines quantity
 
+-----
 
 
 
