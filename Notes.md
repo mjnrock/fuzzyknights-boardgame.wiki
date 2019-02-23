@@ -1,4 +1,4 @@
-At the beginning of every day, the first player rolls a 1d4 and a 1dP.
+At the beginning of every day, all players roll a 1d4 and a 1dP.
 
 1d4 determines resource, item, monster.
 
