@@ -1,2 +1,12 @@
 At the beginning of every day, the first player rolls a 1d4 and a 1dP.
 
+1d4 determines resource, item, monster.
+
+1,2 = Resource
+3   = Item
+4   = Monster
+
+1dP >= 60 = success/place token randomly
+
+
+
