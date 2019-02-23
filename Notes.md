@@ -19,9 +19,14 @@ Spawns at any of your cities
 
 ------
 
-
 ### Battle
 Hero tier/rank dice is equivalent to tier 2 rank 2 (2d6+6)
+
+----
+
+On a monster interaction, roll a 1dP. 
+100% defects
+80 or 90 bribe, else attack
 
 
 
