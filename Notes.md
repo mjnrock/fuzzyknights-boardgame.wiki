@@ -34,6 +34,26 @@ Bribe cost is identical to appropriate tiered and ranked city recruit
 
 -----
 
+### City Defensibility
+All cities start with 1 ramparts. 
+
+----
+
+### City Buildings
+####City Resource Mines 
+Costs 1gold, 1 wood, 1 stone. 
+Roll 1d4 for resource type
+Add +1 to that type to city's production per turn permanently.
+
+#### Ramparts
+Any city can have up to 2 ramparts at a time
+For every rampart that exists on a city, an assaulting player must spend an entire turn sieging
+During a siege, it is not possible to build ramparts
+A city can only be assaulted by a hero if no ramparts are present on that city
+Level 1 Ramparts = 5 stone
+Level 2 Ramparts = 10 stone
+
+
 
 
 
