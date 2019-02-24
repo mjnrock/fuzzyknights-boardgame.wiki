@@ -17,6 +17,7 @@ You cannot build more than 1 building per turn per city
 
 Hero costs 5 gold
 Spawns at any of your cities
+Hero cannot spawn at a city with a garrisoned hero
 
 ------
 
