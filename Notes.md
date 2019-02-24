@@ -58,6 +58,9 @@ A city can only be assaulted by a hero if no ramparts are present on that city
 Level 1 Ramparts = 5 stone
 Level 2 Ramparts = 10 stone
 While a city is under siege, no building or recruitment can occur in that city
+To initiate a siege, you must have at least 10 movement in your movement phase for that hero
+Starting a siege ends movement for that hero, regardless of remaining movement
+
 
 -----
 
