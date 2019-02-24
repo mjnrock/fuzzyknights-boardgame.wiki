@@ -99,3 +99,6 @@ M 8g 5s 16w 5f
 P 1g 5s 6w 11f
 A 4g 2s 11w 7f
 
+----
+
+If a Player chooses to attack an enemy `Squad` with more than **one (1)** `Squad`, then the attacking Player must choose **one (1)** of his or her attacking `Squads` as the "Meat Shield" who will take any damage that skirmish
