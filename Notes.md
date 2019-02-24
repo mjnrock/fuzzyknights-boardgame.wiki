@@ -73,6 +73,7 @@ City must be built at a hero. Hero must have at least 1 move left in their turn.
 
 ### You suck as a leader rule™
 If hero falls in battle, but army still manages to win, 1 of the highest tiered units flees
+If hero falls in battle, gold collected, but movement for that hero ends.
 
 ---
 Any neutral monster fight rewards the player 1 gold per neutral monster killed. (Only if the player wins)
