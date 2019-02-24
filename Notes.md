@@ -77,4 +77,8 @@ If hero falls in battle, but army still manages to win, 1 of the highest tiered 
 ---
 Any neutral monster fight rewards the player 1 gold per neutral monster killed. (Only if the player wins)
 
+---
+
+Whenever there is a neutral monster battle, the neutral monsters are controlled by all the other players in a manner they all agree upon.
+
 
