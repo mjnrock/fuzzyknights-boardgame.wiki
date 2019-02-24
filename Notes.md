@@ -53,8 +53,11 @@ A city can only be assaulted by a hero if no ramparts are present on that city
 Level 1 Ramparts = 5 stone
 Level 2 Ramparts = 10 stone
 
+-----
 
+Players start with a Tier 1, Rank 1 building for the Capital city.  Because of this, they instead start with 5 gold and 5 wood.
 
+-----
 
 
 
