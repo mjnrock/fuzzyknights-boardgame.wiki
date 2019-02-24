@@ -46,6 +46,7 @@ Roll 1d4 for resource type
 Add +1 to that type to city's production per turn permanently.
 
 #### Ramparts
+Only the Capital gets a free Level 1 Rampart upon placement, all other Cities start with no ramparts
 Any city can have up to 2 ramparts at a time
 For every rampart that exists on a city, an assaulting player must spend an entire turn sieging
 During a siege, it is not possible to build ramparts
@@ -58,9 +59,6 @@ Level 2 Ramparts = 10 stone
 Players start with a Tier 1, Rank 1 building for the Capital city.  Because of this, they instead start with 5 gold and 5 wood.
 
 -----
-
-
-
 
 
 
