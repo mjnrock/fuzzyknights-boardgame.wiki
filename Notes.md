@@ -53,6 +53,7 @@ During a siege, it is not possible to build ramparts
 A city can only be assaulted by a hero if no ramparts are present on that city
 Level 1 Ramparts = 5 stone
 Level 2 Ramparts = 10 stone
+While a city is under siege, no building or recruitment can occur in that city
 
 -----
 
