@@ -60,6 +60,8 @@ Players start with a Tier 1, Rank 1 building for the Capital city.  Because of t
 
 -----
 
+City build limit is 2 per Player, per Board
 
+-----
 
 
