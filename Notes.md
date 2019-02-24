@@ -90,3 +90,7 @@ Whenever there is a neutral monster battle, the neutral monsters are controlled 
 
 In any battle, ties favor the defending army
 
+----
+
+EDIT Mine guardian chance is 1dP >= 90%
+
