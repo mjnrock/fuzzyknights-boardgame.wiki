@@ -94,3 +94,8 @@ In any battle, ties favor the defending army
 
 EDIT Mine guardian chance is 1dP >= 90%
 
+CURRENT GAME STATUS
+M 8g 5s 16w 5f
+P 1g 5s 6w 11f
+A 4g 2s 11w 7f
+
