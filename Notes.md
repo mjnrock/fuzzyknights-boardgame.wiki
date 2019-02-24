@@ -67,6 +67,7 @@ Players start with a Tier 1, Rank 1 building for the Capital city.  Because of t
 
 City build limit per Player is 2 per Player, per Board
 City costs 5g, 5w, and 10s to build
+City must be built at a hero. Hero must have at least 1 move left in their turn. Upon building, hero movement ends
 
 -----
 
