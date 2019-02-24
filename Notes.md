@@ -2,6 +2,7 @@ At the beginning of every day, all players roll a 1d4 and a 1dP.
 
 1d4 determines resource, item, monster.
 
+
 1,2 = Resource
 3   = Item
 4   = Monster
@@ -27,6 +28,7 @@ Hero tier/rank dice is equivalent to tier 2 rank 2 (2d6+6)
 On a monster interaction, roll a 1dP. 
 100% defects
 80 or 90 bribe, else attack
+10 doubles quantity of monsters 
 
 2d6 determines quantity of monsters
 
