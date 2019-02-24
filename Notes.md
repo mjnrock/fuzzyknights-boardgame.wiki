@@ -68,6 +68,6 @@ City build limit per Player is 2 per Player, per Board
 If hero falls in battle, but army still manages to win, 1 of the highest tiered units flees
 
 ---
-1 gold per monster kill
+Any neutral monster fight rewards the player 1 gold per neutral monster killed. (Only if the player wins)
 
 
