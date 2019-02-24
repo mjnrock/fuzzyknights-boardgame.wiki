@@ -60,8 +60,11 @@ Players start with a Tier 1, Rank 1 building for the Capital city.  Because of t
 
 -----
 
-City build limit is 2 per Player, per Board
+City build limit per Player is 2 per Player, per Board
 
 -----
+
+### You suck as a leader rule™
+If hero falls in battle, but army still manages to win, 1 of the highest tiered units flees
 
 
