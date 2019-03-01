@@ -1,5 +1,10 @@
-1. [here](#mines--%EF%B8%8F-)
-2. [here](#hero)
+1. [Hero](#hero------2d6-6-)
+  1. [Hero Movement](#hero-movement---)
+  2. [Hero Death](#hero-death)
+2. [Mines](#mines--%EF%B8%8F-)
+3. [Resources](#resources---)
+4. [Items](#items---)
+5. []()
 
 # Player Turns
 After `Daybreak`, each Player takes his or her turn in a *counter clockwise* sequence, starting with the `Anchor`, as determined in the **Board Setup**.
@@ -19,7 +24,7 @@ If a `🧙‍ Hero` `FAINTS` in `Battle`:
 
 A `🧙‍ Hero` must expend `🐎(-1)` for **each** `🎁 Item` to acquire it, consistent with normal `🎁 Item` acquisition rules.
 
-## Hero Movement [ 🐎 ]
+### Hero Movement [ 🐎 ]
 Each `🧙‍ Hero` is able to `MOVE` up to `🎲 1d10 +10` Tiles.  A `🧙‍ Hero` may **only** expend movement from its own movement roll, and can voluntarily end its own movement for that turn at any point.
 
 > **ELI5**
@@ -63,7 +68,7 @@ If the Player or `Ally` owns a `🏰 City` or `⚒️ Mine`, then **all** `Allia
 > 
 > **`ENGAGE` NOTE:** A Tile occupied by a `🧟 Monster` requires the `🧙‍ Hero` to expend `🐎(-1)` to occupy the Tile and `🐎(-1)` to `ENGAGE` the `🧟 Monster`, resulting in `🐎(-1) + 🐎(-1) = 🐎(-2)`
 
-## Hero Death
+### Hero Death
 In **any and all** cases where a `🧙‍ Hero` dies, **all** `🎁 Items` are dropped at the Tile on which the `🧙‍ Hero` died.
 
 > **[ Special Case ]** If the `🧙‍ Hero` dies at a `🏰 City`, the `🎁 Items` are instead placed within the `Armory` of that `🏰 City` and normal `Armory` rules apply.
