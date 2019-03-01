@@ -1,10 +1,13 @@
 1. [Hero](#hero------2d6-6-)
-  * [Hero Movement](#hero-movement---)
-  * [Hero Death](#hero-death)
+   1. [Hero Movement](#hero-movement---)
+   2. [Hero Death](#hero-death)
 2. [Mines](#mines--%EF%B8%8F-)
 3. [Resources](#resources---)
 4. [Items](#items---)
-5. []()
+5. [Monsters](#monsters---)
+6. [Cities](#cities------3d3-9-)
+7. [Multiply-Occupied Tiles](#multiply-occupied-tiles)
+8. [Miscellaneous](#miscellaneous)
 
 # Player Turns
 After `Daybreak`, each Player takes his or her turn in a *counter clockwise* sequence, starting with the `Anchor`, as determined in the **Board Setup**.
