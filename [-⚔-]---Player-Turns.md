@@ -235,13 +235,13 @@ Up to `🎲 2d6` `🧟 Monsters` decide to adventure with the `🧙‍ Hero`, at
 Up to `🎲 2d6` `🧟 Monsters` decide to adventure with the `🧙‍ Hero`, **for FREE**.  The Player does not have to take all of them.
 
 ## Cities [ 🏰 - `🎲 3d3 +9` ]
-Before a `🏰 City` can be attacked, it must not have any `Ramparts` present.  If it does, the `🧙‍ Hero` must spend `SIEGE = 🐎(-15)` and end its turn in a Tile immediately adjacent to the `Enemy City` and `SIEGE` it.
+Before a `🏰 City` can be attacked, it must not have any `🛡 Ramparts` present.  If it does, the `🧙‍ Hero` must spend `SIEGE = 🐎(-15)` and end its turn in a Tile immediately adjacent to the `Enemy City` and `SIEGE` it.
 
 > **[ Special Case ]** If the `🧙‍ Hero` has *at least* `🐎(15)` remaining, it can `SIEGE` by ending its turn.
 
-If a `🧙‍ Hero` `SIEGES` a `🏰 City`, then destroy that `City's` `Ramparts`.  While a `🏰 City` is under `SIEGE`, it produces **`0 Resources`** and it cannot produce `Mercenaries`, `🧙‍ Heroes`, or `Buildings` during the *next* `Daybreak`.
+If a `🧙‍ Hero` `SIEGES` a `🏰 City`, then destroy that `City's` `🛡 Ramparts`.  While a `🏰 City` is under `SIEGE`, it produces **`0 Resources`** and it cannot produce `Mercenaries`, `🧙‍ Heroes`, or `Buildings` during the *next* `Daybreak`.
 
-Once the `Ramparts` are destroyed, a `🧙‍ Hero` can attack the `🏰 City` as it would attack a `🧟 Monster` Token.  In `Battle`, the `🏰 City` get its own roll of `🎲 3d3 +9` each round.
+Once the `🛡 Ramparts` are destroyed, a `🧙‍ Hero` can attack the `🏰 City` as it would attack a `🧟 Monster` Token.  In `Battle`, the `🏰 City` get its own roll of `🎲 3d3 +9` each round.
 
 ### Garrisoned Heroes
 A `Garrisoned`
