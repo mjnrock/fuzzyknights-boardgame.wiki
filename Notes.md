@@ -1,11 +1,14 @@
 # Notes 2019-03-01
+### Resources stored on Heroes, Cities
 Consider making resources have to be stored either in a City or on a Hero
 When you kill a Hero or conquer a City, you get all of the resources on that Hero / in that City
 To move resources between Cities, you must have a Hero grab them from one city and move them to the other
 
+
+
 ---
 
-# Notes - 1900-01-01
+# Notes 1900-01-01
 At the beginning of every day, all players roll a 1d4 and a 1dP.
 
 1d4 determines resource, item, monster.
