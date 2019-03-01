@@ -1,1 +1,3 @@
-Welcome to the fuzzyknights-boardgame wiki!
+[ ⚔ ] - Normal Mode
+[ ⚔⚔ ] - Hard Mode
+[ ⚔⚔⚔ ] - Campaign Mode
