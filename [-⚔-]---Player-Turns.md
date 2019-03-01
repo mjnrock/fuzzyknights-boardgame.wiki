@@ -1,6 +1,6 @@
 1. [Hero](#hero------2d6-6-)
-  1. [Hero Movement](#hero-movement---)
-  2. [Hero Death](#hero-death)
+  * [Hero Movement](#hero-movement---)
+  * [Hero Death](#hero-death)
 2. [Mines](#mines--%EF%B8%8F-)
 3. [Resources](#resources---)
 4. [Items](#items---)
