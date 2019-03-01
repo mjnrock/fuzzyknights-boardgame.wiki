@@ -4,7 +4,9 @@ Consider making resources have to be stored either in a City or on a Hero
 When you kill a Hero or conquer a City, you get all of the resources on that Hero / in that City
 To move resources between Cities, you must have a Hero grab them from one city and move them to the other
 
-Each Daybreak, the Hero taxation is taken directly from each Hero's coffers first (maximum of 1 gold per Hero--i.e. one Hero cannot pay for another), then the Cities' purse second.  If taxation cannot be paid, any Hero that *started* the Turn with 0 gold must individually accumulate gold by the end of its movement or else it will disband.
+
+### Resources stored in King's Purse (Player), Heroes
+Each Daybreak, the Hero taxation is taken directly from each Hero's coffers first (maximum of 1 gold per Hero--i.e. one Hero cannot pay for another), then the King's Purse second.  If taxation cannot be paid, any Hero that *started* the Turn with 0 gold must individually accumulate gold by the end of its movement or else it will disband.
 
 ---
 
