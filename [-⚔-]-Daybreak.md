@@ -1,5 +1,5 @@
 # Daybreak
-At the beginning of every `Day`, **all** Players engage in `💰 Resource` collection and expenditures.  Players can `Build` **one (1)** time per `Day`, per `🏰 City`.  Any `Recruitments` purchased will be placed at the `🏰 City` and a `🧙‍ Hero` must come and collect them.
+At the beginning of every `Day`, **all** Players engage in `💰 Resource` collection and expenditures.  Players can `Build` **one (1)** time per `Day`, per `🏰 City`.  Any `🤺 Mercenaries` purchased will be placed at the `🏰 City` and a `🧙‍ Hero` must come and collect them.
 
 > If a `🧙‍ Hero` is already `Garrisoned` to a `🏰 City` and `🤺 Mercenaries` are purchased (at that same `🏰 City`), then the Player can decide how to allocate those `🤺 Mercenaries` between that `🏰 City` and that `🧙‍ Hero`.
 
