@@ -1,4 +1,5 @@
-[here](#mines--%EF%B8%8F-),
+1. [here](#mines--%EF%B8%8F-)
+2. [here](#hero)
 
 # Player Turns
 After `Daybreak`, each Player takes his or her turn in a *counter clockwise* sequence, starting with the `Anchor`, as determined in the **Board Setup**.
