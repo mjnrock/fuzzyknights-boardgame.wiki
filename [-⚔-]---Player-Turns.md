@@ -1,3 +1,5 @@
+[here](#mines),
+
 # Player Turns
 After `Daybreak`, each Player takes his or her turn in a *counter clockwise* sequence, starting with the `Anchor`, as determined in the **Board Setup**.
 
@@ -52,7 +54,7 @@ If the Player or `Ally` owns a `🏰 City` or `⚒️ Mine`, then **all** `Allia
 > |**4**|🐎(-1)|🎁🎁🐎(-3)|🐎(-1)|🐎(-1)|🐎(-1)|
 > |**5**|🧟🐎(-2)|🐎(-1)|🐎(-1)|🐎(-1)|⚒️🐎(*)|
 > 
-> **`INTERACT` NOTE:** Because of the **`💰[4, 2]`** and **`💰[2, 4]`**, the `🧙‍ Hero` must spend `🐎(-1)` on the TIle movement and `🐎(-1)` to `INTERACT` with ("pick up") the `💰 Resource`.  Each `🐎(X)` on the `Map` below represents how movement *that Tile alone* costs.
+> **`INTERACT` NOTE:** Because of the **`💰[4, 2]`** and **`💰[2, 4]`**, the `🧙‍ Hero` must spend `🐎(-1)` on the Tile movement and `🐎(-1)` to `INTERACT` with ("pick up") the `💰 Resource`.  Each `🐎(X)` on the `Map` below represents how movement *that Tile alone* costs.
 > 
 > **`ENGAGE` NOTE:** Notice above that the `Mines` and `🏰 City` have an * next to them indicating that they would only cost `🐎(-1)` instead of `🐎(-2)` **if and only if** the Player currently owns it.  If the `⚒️ Mine` or `City
 >
