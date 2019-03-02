@@ -287,9 +287,11 @@ If a Tile is occupied by more than `1` Token, then the following priority order 
 Below are some random things not *often* relevant to the game, but it may come up.
 
 ### Voting
-If a situation arises where a `Vote` is necessary, then each Player can "cast" `1 Vote`.  In the event of a tie (e.g. an even number of Players), the `Anchor` determines the result based on whatever criteria s/he chooses.  If this becomes problematic, the `Vote` automatically fails.
+Do not read this section too rigidly, it is meant as a high-level guidance, but the ultimate decision is up to you.
 
-> **TIP:** In the event of a tie and you are the `Anchor`, consider introducing light-hearted fun at the other Players' expense, such as pitting each side of the `Vote` against each other by some means (e.g. a mini event, a trivia contest, etc.).
+If a situation arises where a `Vote` is necessary, then each Player can "cast" `1 Vote`.  In the event of a tie (e.g. an even number of Players), choose a reconciliation method that has fair and even odds (e.g. flip a coin, roll a `1dP` and split `10 - 50` and `60 - 100`, etc.), or create a fun and/or competitive event to decide.
+
+> **TIP:** In the event of a tie, consider introducing light-hearted fun at the other Players' expense, such as pitting each side of the `Vote` against each other by some means (e.g. a mini event, a trivia contest, etc.).
 
 ### Fractional Remains
 Intuitively, imagine all fractional roles as if they were dividing people and you must keep them alive--you can't have half a person (at least, not a person that is still alive...).
@@ -297,6 +299,8 @@ Intuitively, imagine all fractional roles as if they were dividing people and yo
 Any time an event happens where there are fractional remains, you must ***always remove (truncate) the decimal portion***.  This remains true *even if* the fraction would *round* up (e.g. 0.6).
 
 ### Alliance
-An `Alliance` can be made with any Player at any time, and if an `Alliance` forms, then each Player continues to operate independently; however, each Player in the `Alliance` can treat the other `Alliance Members'` `🏰 Cities` and `Mines` as **unoccupied Tiles** for movement.
+An `Alliance` can be made with any Player at any time, and if an `Alliance` forms, then each Player continues to operate independently; however, each Player in the `Alliance` can treat the other `Alliance Members'` `🏰 Cities` and `Mines` and **unoccupied Tiles** for movement.
 
 *Any other perks or restrictions are determined by the `Alliance Members` themselves.*
+
+Alliance business is a good situation to introduce `Voting`, if the number of Players warrants it.
