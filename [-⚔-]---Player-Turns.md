@@ -262,7 +262,9 @@ If a `🧙‍ Hero` `SIEGES` a `🏰 City`, then destroy that `City's` `🛡 Ram
 Once the `🛡 Ramparts` are destroyed, a `🧙‍ Hero` can attack the `🏰 City` as it would attack a `🧟 Monster` Token.  In `Battle`, the `🏰 City` get its own roll of `🎲 3d3 +9` each round.
 
 ### Garrisoned Heroes
-A `Garrisoned`
+A `Garrisoned` `🧙‍ Hero` cannot be attacked directly, as it is protected by the `🏰 City`.  If a `🏰 City` is attacked while a `🧙‍ Hero` is `Garrisoned`, then the `🧙‍ Hero` and its `Army` will assist in defending the `🏰 City`.
+
+> **NOTE:** If A `Garrisoned` `🧙‍ Hero` is at a `🏰 City` while it is attacked, there would be a `🧙‍ Hero`, a `🏰 City`, and the aggregation of the `Recruits` both in the `🏰 City` and on the `🧙‍ Hero` (if there were any) defending the  `🏰 City`.
 
 ### Armory
 A `City's` `Armory` is simply a collection of `🎁 Items` that any `🧙‍ Hero` currently `Garrisoned` at that `🏰 City` can exchange, deposit, or withdraw `🎁 Items`.
