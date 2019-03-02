@@ -18,11 +18,9 @@ Encampment
 - A Hero must build on its current Tile
 - Tile must *only* be occupied the Hero to build
 
-1) Village
-2) Town
-3) City
-4) Castle
-5) Fortifications - At Level 5, you can create a 2nd Ramparts
+1) Villa
+2) Estate
+3) Castle - At Level 3, you can create a 2nd Ramparts
 
 ---
 
