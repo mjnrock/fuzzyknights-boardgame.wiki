@@ -248,8 +248,11 @@ Up to `🎲 2d6` `🧟 Monsters` decide to adventure with the `🧙‍ Hero`, at
 Up to `🎲 2d6` `🧟 Monsters` decide to adventure with the `🧙‍ Hero`, **for FREE**.  The Player does not have to take all of them.
 
 ## Cities [ 🏰 - `🎲 3d3 +9` ]
-Before a `🏰 City` can be attacked, it must not have any `🛡 Ramparts` present.  If it does, the `🧙‍ Hero` can either:
+Before a `🏰 City` can be attacked, it must not have any `🛡 Ramparts` present.  If it does have `🛡 Ramparts` present, then the `🧙‍ Hero` can either:
 * Forego its roll and perform a `SIEGE`
+
+***OR***
+
 * Risk a roll `>= 15` to potentially move a few Tiles before `SIEGING`.  If a roll is `< 15`, then that `Hero` **cannot** `SIEGE` that turn.
 
 > **[ Special Case ]** If the `🧙‍ Hero` has *at least* `🐎(15)` remaining, it can `SIEGE` by ending its turn.
