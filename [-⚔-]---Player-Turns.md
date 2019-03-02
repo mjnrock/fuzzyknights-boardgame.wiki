@@ -240,9 +240,9 @@ Upon landing on a Tile with a `🧟 Monster` Token, roll a `🎲 1dP` to determi
 > **The Player will fight `🧟(x19)` and, if victorious, will receive `19 / 2 = 9.5` => `💰(+9)`**
 
 #### `BRIBE`
-Up to `🎲 2d6` `🧟 Monsters` decide to adventure with the `🧙‍ Hero`, at the expense of `💰(-2) per Monster`.  The Player does not have to take all of them.
+Up to `🎲 2d6` `🧟 Monsters` decide to adventure with the `🧙‍ Hero`, at the expense of `💰(-3) per Monster`.  The Player does not have to take all of them.
 
-> **TIP:** While the cost is 2x that of the cost at a `🏰 City`, there might be strategic advantage to boosting your `Army`--even at the higher cost--especially under circumstances where you plan to attack your enemies soon.
+> **TIP:** While the cost is 1.5x that of the cost at a `🏰 City`, there might be strategic advantage to boosting your `Army`--even at the higher cost--especially under circumstances where you plan to attack your enemies soon.
 
 #### `DEFECT`
 Up to `🎲 2d6` `🧟 Monsters` decide to adventure with the `🧙‍ Hero`, **for FREE**.  The Player does not have to take all of them.
