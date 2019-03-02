@@ -63,13 +63,15 @@ If the Player or `Ally` owns a `🏰 City` or `⚒️ Mine`, then **all** `Allia
 > |**4**|🐎(-1)|🎁🎁🐎(-3)|🐎(-1)|🐎(-1)|🐎(-1)|
 > |**5**|🧟🐎(-1)|🐎(-1)|🐎(-1)|🐎(-1)|⚒️🐎(-1)|
 > 
-> **`INTERACT` NOTE:** Because of the **`💰[4, 2]`** and **`💰[2, 4]`**, the `🧙‍ Hero` must spend `🐎(-1)` on the TIle movement and `🐎(-1)` to `INTERACT` with ("pick up") the `💰 Resource`.  Each `🐎(X)` on the `Map` below represents how movement *that Tile alone* costs.
+> **`INTERACT` NOTE:** Because of the **`💰[4, 2]`** and **`💰[2, 4]`**, the `🧙‍ Hero` must spend `🐎(-1)` on the Tile movement and `🐎(-1)` to `INTERACT` with ("pick up") the `💰 Resource`.  Each `🐎(X)` on the `Map` below represents how movement *that Tile alone* costs.
 > 
 > **`ENGAGE` NOTE:** Notice above that the `🏰 City` has an * next to them indicating that it would only cost `🐎(-1)` **if and only if** the Player currently owns it.  If the `🏰 City` is owned by another Player, normal `🏰 City`  `ENGAGEMENT` rules apply.
 >
-> **`INTERACT` NOTE:** Notice at **`[2, 4]`** that there are `2 Item [ 🎁 ]` Tokens.  This *can only happen* as a result of a `🧙‍ Hero` dying on that Tile, but is perfectly acceptable under that condition for a TIle to have multiple `🎁 Item` tokens.  Because there are `🎁(2)`, the `🧙‍ Hero` must spend `🐎(-1)` to occupy the Tile, `🐎(-1)` to acquire the **first (1st)** 🎁, and 🐎(-1) to acquire the **second** 🎁, resulting in `🐎(-1) + 🐎(-1) + 🐎(-1) = 🐎(-3)`.
+> **`INTERACT` NOTE:** Notice at **`[2, 4]`** that there are `2 Item [ 🎁 ]` Tokens.  This *can only happen* as a result of a `🧙‍ Hero` dying on that Tile, but is perfectly acceptable under that condition for a Tile to have multiple `🎁 Item` tokens.  Because there are `🎁(2)`, the `🧙‍ Hero` must spend `🐎(-1)` to occupy the Tile, `🐎(-1)` to acquire the **first (1st)** 🎁, and 🐎(-1) to acquire the **second** 🎁, resulting in `🐎(-1) + 🐎(-1) + 🐎(-1) = 🐎(-3)`.
 > 
-> **`ENGAGE` NOTE:** A Tile occupied by a `🧟 Monster` requires the `🧙‍ Hero` to expend `🐎(-1)` to occupy the Tile and `🐎(-1)` to `ENGAGE` the `🧟 Monster`, resulting in `🐎(-1) + 🐎(-1) = 🐎(-2)`
+> **`ENGAGE` NOTE:** A Tile occupied by a `🧟 Monster` requires the `🧙‍ Hero` to expend `🐎(-1)` to occupy the Tile.  If a `🧙‍ Hero` is ever on a Tile with a `🧟 Monster`, the `🧙‍ Hero` **must** perform normal `🧟 Monster` interaction rules.
+>
+> **`INTERACT` NOTE:** A Tile occupied by a `⚒️️ Mine` requires the `🧙‍ Hero` to expend `🐎(-1)` to occupy the Tile.  If a `🧙‍ Hero` is ever on a Tile with a `⚒️️ Mine`, the `🧙‍ Hero` **must** perform normal `⚒️️ Mine` interaction rules.
 
 ## Hero Death
 In **any and all** cases where a `🧙‍ Hero` dies, **all** `🎁 Items` are dropped at the Tile on which the `🧙‍ Hero` died.
@@ -295,6 +297,6 @@ Intuitively, imagine all fractional roles as if they were dividing people and yo
 Any time an event happens where there are fractional remains, you must ***always remove (truncate) the decimal portion***.  This remains true *even if* the fraction would *round* up (e.g. 0.6).
 
 ### Alliance
-An `Alliance` can be made with any Player at any time, and if an `Alliance` forms, then each Player continues to operate independently; however, each Player in the `Alliance` can treat the other `Alliance Members'` `🏰 Cities` and `Mines` and **unoccupied Tiles** for movement.
+An `Alliance` can be made with any Player at any time, and if an `Alliance` forms, then each Player continues to operate independently; however, each Player in the `Alliance` can treat the other `Alliance Members'` `🏰 Cities` and `Mines` as **unoccupied Tiles** for movement.
 
 *Any other perks or restrictions are determined by the `Alliance Members` themselves.*
