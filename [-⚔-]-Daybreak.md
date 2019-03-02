@@ -43,6 +43,7 @@ Each `🧙‍ Hero` that a Player has must be paid *each* turn to continue to fi
 Each `🏰 City` can build **one (1)** `Building` per `Day`.  Players can `Recruit` as many `🤺 Mercenaries` as s/he can afford, so long as all prerequisites are met.
 
 ### Step 3.A) Buildings
+## The Base Camp rework is the new City, update the verbiage in all files
 |Base Camp|Cost|Reward `/Day`|Prerequisite|
 |-|-|-|-|
 |*Encampment*|**`5 💰`**|**`💰(+2)`**|*Hero**|
@@ -50,7 +51,6 @@ Each `🏰 City` can build **one (1)** `Building` per `Day`.  Players can `Recru
 |*Estate*|**`15 💰`**|**`💰(+4)`**|*Villa*|
 |*Castle*|**`25 💰`**|**`💰(+6)`**|*Estate*|
 
-* Base Camp upgrades are compounded
 * Hero must be on an otherwise unoccupied Tile and sacrifices himself to become the Mayor.  All Mercenaries, Gold, and Items transfer to the City.
 
 |Ramparts|Cost|Prerequisite|
@@ -69,7 +69,7 @@ Each `🏰 City` can build **one (1)** `Building` per `Day`.  Players can `Recru
 
 |Recruit|Cost|Prerequisite|
 |-|-|-|
-|*🤺 Mercenary*|**`1 💰`**|*Mercenary Camp*|
+|*🤺 Mercenary*|**`2 💰`**|*Mercenary Camp*|
 
 ## Step 4) Token Placement Rolls
 *Starting on the second* `Day`, **all** Players roll a `1dP >= 60`.  In the event of a successful roll, that Player should then roll a `1d4` to determine which type of Token s/he will place.  After determining the Token type, the Player can place that Token on **any** unoccupied Tile.
