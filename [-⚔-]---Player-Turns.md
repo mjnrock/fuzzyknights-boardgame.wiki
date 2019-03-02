@@ -110,10 +110,16 @@ If the `⚒️ Mine` was **not** owned by a Player, then normal `🧟 Monster` r
 
 > *Example*
 > 
+> **ASSUME:** That the *highest* `🏰 City` construction is a `Villa` out of all Players `🏰 Cities`.
+>
 > |Roll|Result||Implication|
 > |-|-|-|-|
 > |🎲 **`1dP`**|`90`|=>|`🎲 1d6 +2 Guardians`|
 > 
+> |Highest Overall|Roll|
+> |---|---|
+> |*Villa*|🎲 **`1d6 +2`**|
+>
 > |Roll|Result||Implication|
 > |-|-|-|-|
 > |🎲 **`1d6 +2`**|`5`|=>|`5 Guardians`|
