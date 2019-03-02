@@ -49,7 +49,7 @@ Each `🏰 City` can build **one (1)** `Building` per `Day`.  Players can `Recru
 |*Encampment*|**`5 💰`**|**`💰(+2)`**|*Hero**|
 |*Villa*|**`10 💰`**|**`💰(+3)`**|*Encampment*|
 |*Estate*|**`15 💰`**|**`💰(+4)`**|*Villa*|
-|*Castle*|**`25 💰`**|**`💰(+6)`**|*Estate*|
+|*Castle*|**`25 💰`**|**`💰(+5)`**|*Estate*|
 
 * Hero must be on an otherwise unoccupied Tile and sacrifices himself to become the Mayor.  All Mercenaries, Gold, and Items transfer to the City.
 
