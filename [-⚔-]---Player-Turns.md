@@ -57,15 +57,15 @@ If the Player or `Ally` owns a `🏰 City` or `⚒️ Mine`, then **all** `Allia
 > 
 > |0,0|1|2|3|4|5|
 > |-|-|-|-|-|-|
-> |**1**|🐎(-1)|🐎(-1)|🧟🐎(-2)|🐎(-1)|🐎(-1)|
-> |**2**|🏰🐎(*)|🐎(-1)|🐎(-1)|💰🐎(-2)|⚒️️🐎(*)|
+> |**1**|🐎(-1)|🐎(-1)|🧟🐎(-1)|🐎(-1)|🐎(-1)|
+> |**2**|🏰🐎(*)|🐎(-1)|🐎(-1)|💰🐎(-2)|⚒️️🐎(-1)|
 > |**3**|🐎(-1)|🐎(-1)|🧙‍|🐎(-1)|🎁🐎(-2)|
 > |**4**|🐎(-1)|🎁🎁🐎(-3)|🐎(-1)|🐎(-1)|🐎(-1)|
-> |**5**|🧟🐎(-2)|🐎(-1)|🐎(-1)|🐎(-1)|⚒️🐎(*)|
+> |**5**|🧟🐎(-1)|🐎(-1)|🐎(-1)|🐎(-1)|⚒️🐎(-1)|
 > 
 > **`INTERACT` NOTE:** Because of the **`💰[4, 2]`** and **`💰[2, 4]`**, the `🧙‍ Hero` must spend `🐎(-1)` on the TIle movement and `🐎(-1)` to `INTERACT` with ("pick up") the `💰 Resource`.  Each `🐎(X)` on the `Map` below represents how movement *that Tile alone* costs.
 > 
-> **`ENGAGE` NOTE:** Notice above that the `Mines` and `🏰 City` have an * next to them indicating that they would only cost `🐎(-1)` instead of `🐎(-2)` **if and only if** the Player currently owns it.  If the `⚒️ Mine` or `City
+> **`ENGAGE` NOTE:** Notice above that the `🏰 City` has an * next to them indicating that it would only cost `🐎(-1)` **if and only if** the Player currently owns it.  If the `🏰 City` is owned by another Player, normal `🏰 City`  `ENGAGEMENT` rules apply.
 >
 > **`INTERACT` NOTE:** Notice at **`[2, 4]`** that there are `2 Item [ 🎁 ]` Tokens.  This *can only happen* as a result of a `🧙‍ Hero` dying on that Tile, but is perfectly acceptable under that condition for a TIle to have multiple `🎁 Item` tokens.  Because there are `🎁(2)`, the `🧙‍ Hero` must spend `🐎(-1)` to occupy the Tile, `🐎(-1)` to acquire the **first (1st)** 🎁, and 🐎(-1) to acquire the **second** 🎁, resulting in `🐎(-1) + 🐎(-1) + 🐎(-1) = 🐎(-3)`.
 > 
