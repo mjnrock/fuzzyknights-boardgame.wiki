@@ -8,6 +8,22 @@ To move resources between Cities, you must have a Hero grab them from one city a
 ### Resources stored in King's Purse (Player), Heroes
 Each Daybreak, the Hero taxation is taken directly from each Hero's coffers first (maximum of 1 gold per Hero--i.e. one Hero cannot pay for another), then the King's Purse second.  If taxation cannot be paid, any Hero that *started* the Turn with 0 gold must individually accumulate gold by the end of its movement or else it will disband.
 
+
+### City Gold Mines are City Upgrades
+Instead of Gold Mines, upgrade the City between
+
+Encampment
+- Normal starting City size
+- 5g and you have to sacrifice a Hero to become the Lord
+- A Hero must build on its current Tile
+- Tile must *only* be occupied the Hero to build
+
+Village
+Town
+City
+Castle
+Fortifications - At Level 5, you can create a 2nd Ramparts
+
 ---
 
 # Notes 1900-01-01
