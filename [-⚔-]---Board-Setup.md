@@ -1,14 +1,15 @@
-# Appendix
-1. [Board Setup](#board-setup)
-1. [Banker](#step-1-banker)
-1. [Token Placement](#step-2-token-placement)
-1. [Determine the Anchor](#step-3-determine-the--anchor)
-1. [Settlement Placement](#step-4-settlement-placement)
-1. [Distribute Resources](#step-5-distribute-resources)
+# Table of Contents
+- [Table of Contents](#table-of-contents)
+- [Board Setup](#board-setup)
+	- [Step 1) Banker](#step-1-banker)
+	- [Step 2) Token Placement](#step-2-token-placement)
+	- [Step 3) Determine the `⚓ Anchor`](#step-3-determine-the--anchor)
+	- [Step 4) Settlement Placement](#step-4-settlement-placement)
+	- [Step 5) Distribute Resources](#step-5-distribute-resources)
 
 # Board Setup
 
-*[Back to Top](#appendix)*
+*[Back to Top](#table-of-contents)*
 
 There can be up to **`4`** Players per Game Board (`🗺️ Map`).  If multiple `🗺️ Maps` are being used, Players can choose how to align them.
 
@@ -16,13 +17,13 @@ There can be up to **`4`** Players per Game Board (`🗺️ Map`).  If multiple 
 
 ## Step 1) Banker
 
-*[Back to Top](#appendix)*
+*[Back to Top](#table-of-contents)*
 
 Choose a banker(s) by whatever method you wish (e.g. a designated banker, self-banking, etc.)
 
 ## Step 2) Token Placement
 
-*[Back to Top](#appendix)*
+*[Back to Top](#table-of-contents)*
 
 There are **`4`** different types of tokens that will be dropped or placed randomly (Players' choice) on the board for setup.
 
@@ -46,7 +47,7 @@ There are **`4`** different types of tokens that will be dropped or placed rando
 
 ## Step 3) Determine the `⚓ Anchor`
 
-*[Back to Top](#appendix)*
+*[Back to Top](#table-of-contents)*
 
 Each Player will roll `🎲 1d6`. The highest roll becomes the `⚓ Anchor` and Player turn-order will proceed *counter clockwise* from the `⚓ Anchor`.
 
@@ -54,7 +55,7 @@ In the event of ties on the highest rolls, those Players continue to roll `🎲 
 
 |Roll|
 |---|
-|🎲 `1d6`|
+|`🎲 1d6`|
 
 > *Example*
 > **Comparing Rolls**
@@ -63,19 +64,20 @@ In the event of ties on the highest rolls, those Players continue to roll `🎲 
 > 
 > |Player|Roll|Result|
 > |---|---|---|
-> |Player A|**`1d6`|🎲 **6**|
-> |Player B|**`1d6`|🎲 **2**|
-> |Player C|**`1d6`|🎲 **3**|
+> |Player A|`🎲 1d6`|`🎲[6]`|
+> |Player B|`🎲 1d6`|`🎲[2]`|
+> |Player C|`🎲 1d6`|`🎲[3]`|
 > 
 > As a result, **Player A** goes first.  Play would proceed *counter clockwise* to **Player A**
 
 ---
 - **`💡 REMINDER`** *The `⚓ Anchor` simply determines who goes first whenever Player ordering must take place (e.g. placing `🏰 Settlements`, moving `🧙‍ Heroes`, etc.)*
+
 ---
 
 ## Step 4) Settlement Placement
 
-*[Back to Top](#appendix)*
+*[Back to Top](#table-of-contents)*
 
 Once the `⚓ Anchor` has been determined, the `🏰 Settlement` of each Player will be placed on **any** open tile on the map.
 
@@ -106,7 +108,7 @@ The `⚓ Anchor` will place his or her `🏰 Settlement` first, then each Player
 
 ## Step 5) Distribute Resources
 
-*[Back to Top](#appendix)*
+*[Back to Top](#table-of-contents)*
 
 There is **`1`** type of `Resource` called **Coin [ 💰 ]**.
 
