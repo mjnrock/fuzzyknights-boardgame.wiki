@@ -1,3 +1,13 @@
+1. [Distribute Resource](#step-1-distribute-resources---)
+  1. [Settlement](#step-1a-settlement---)
+  2. [Mines](#step-1b-mines--%EF%B8%8F-)
+2. [Paying Heroes](#step-2-paying-heroes---)
+3. [Building and Recruitment](#step-3-building-and-recruitment)
+  1. [Buildings](#step-3a-buildings)
+  2. [Recruitment](#step-3b-recruitment----)
+4. [Token Placement Rolls](#step-4-token-placement-rolls)
+5. [Player Turns](#step-5-player-turns)
+
 # Daybreak [ ☀️ ]
 At the beginning of every turn cycle, `☀️ Daybreak` occurs.  **All** Players engage in `💰 Resource` collection and expenditures.  Players can build **`1`** `Building` per `☀️ Day`.  Any `🤺 Mercenaries` purchased will be placed at the `🏰 Settlement` and a `🧙‍ Hero` must come and collect them.
 
