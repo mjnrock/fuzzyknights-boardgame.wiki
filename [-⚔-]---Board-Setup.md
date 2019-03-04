@@ -1,5 +1,4 @@
-# Table of Contents
-- [Table of Contents](#table-of-contents)
+# Table of Contents<!-- omit in toc --> 
 - [Board Setup](#board-setup)
 	- [Step 1) Banker](#step-1-banker)
 	- [Step 2) Token Placement](#step-2-token-placement)
