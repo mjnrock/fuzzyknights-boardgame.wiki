@@ -2,6 +2,7 @@ Multiple rulesets can be played, decoded thus:
 
 * [ ⚔ ] - Normal Mode
 * [ ⚔⚔ ] - Medium Mode
+
 * [ ⚔⚔⚔ ] - Hard Mode
 * [ ⚔⚔⚔⚔ ] - Campaign Mode
 
