@@ -1,8 +1,9 @@
 Multiple rulesets can be played, decoded thus:
 
 * [ ⚔ ] - Normal Mode
-* [ ⚔⚔ ] - Hard Mode
-* [ ⚔⚔⚔ ] - Campaign Mode
+* [ ⚔⚔ ] - Medium Mode
+* [ ⚔⚔⚔ ] - Hard Mode
+* [ ⚔⚔⚔⚔ ] - Campaign Mode
 
 After **Board Setup**, general game play proceeds as follows:
 
