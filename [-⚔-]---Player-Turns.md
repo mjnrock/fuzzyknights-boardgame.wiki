@@ -16,6 +16,7 @@
    1. [Garrisoned Heroes](#garrisoned-heroes)
    1. [Armory](#armory)
    1. [Successful Settlement Assault](#successful-settlement-assault)
+1. [Battle](#battle)
 1. [Multiply-Occupied Tiles](#multiply-occupied-tiles)
    1. [Example Section](#example-section)
 1. [Miscellaneous](#miscellaneous)
@@ -363,6 +364,14 @@ If a `🏰 Settlement` falls to an assault, ***all*** `🎁 Items` in the `Armor
 If a `🧙‍ Hero` was also *defending* a `🏰 Settlement` in the assault, ***all*** `🎁 Items` in the Armor and all `💰 Resources` at that `🏰 Settlement` now become the property of the conquering party.
 
 All `🎁 Items` transferred from the assault go into the `🏰 Settlement's` `Armory` by default.  While it can be readily transferred to a `Garrisoned` `🧙‍ Hero`, conquered `🎁 Items` default to the `🏰 Settlement`.
+
+## Battle
+
+*[Back to Top](#appendix)*
+
+This section describes how to perform battles between/against `🏰 Settlements`, `🧙‍ Heroes`, `🧟 Monsters`, and `⚒️ Mine` `Guardians`.
+
+
 
 ## Multiply-Occupied Tiles
 
