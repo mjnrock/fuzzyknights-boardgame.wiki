@@ -5,7 +5,7 @@
 3. [Resources](#resources---)
 4. [Items](#items---)
 5. [Monsters](#monsters---)
-6. [Cities](#cities------3d3-9-)
+6. [Settlements](#settlement------building-dependent-)
 7. [Multiply-Occupied Tiles](#multiply-occupied-tiles)
 8. [Miscellaneous](#miscellaneous)
 
