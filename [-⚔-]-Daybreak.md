@@ -1,5 +1,5 @@
 # Appendix
-1. [Intro](#daybreak--%EF%B8%8F-)
+1. [Daybreak](#daybreak--%EF%B8%8F-)
 1. [Distribute Resource](#step-1-distribute-resources---)
    1. [Settlement](#step-1a-settlement---)
    1. [Mines](#step-1b-mines--%EF%B8%8F-)
